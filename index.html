@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubre la filosofía estoica: principios, frases célebres y enseñanzas prácticas de Marco Aurelio, Séneca y Epicteto para una vida más serena.">
+  <title>Estoicismo | Filosofía para la vida</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Modo escucha activo — primer elemento en orden de tabulación (WCAG 2.4.3) -->
+  <button
+    id="activar-modo-escucha"
+    type="button"
+    class="sr-only-focusable"
+    aria-label="Activar modo escucha activo para personas con problemas de visión"
+  >
+    Activar modo escucha activo
+  </button>
+
+  <!-- Región live para anuncios dinámicos (WCAG 4.1.3) -->
+  <div
+    id="anuncios-live"
+    class="visually-hidden"
+    aria-live="polite"
+    aria-atomic="true"
+  ></div>
+
+  <div class="page-parallax" aria-hidden="true">
+    <img
+      src="imagen3.png"
+      alt=""
+      class="page-parallax-img"
+    >
+  </div>
+
+  <a href="#contenido-principal" class="skip-link">
+    Saltar al contenido principal
+  </a>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="site-nav" aria-label="Principal">
+        <a href="/" class="site-logo" aria-label="Estoicismo — Ir al inicio">
+          Estoic<span>ismo</span>
+        </a>
+        <button
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="nav-list"
+          aria-label="Abrir menú de navegación"
+        >
+          <span class="nav-toggle-icon" aria-hidden="true">
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+          </span>
+        </button>
+        <ul id="nav-list" class="nav-list">
+          <li><a href="#principios" class="nav-link">Principios</a></li>
+          <li><a href="#frases" class="nav-link">Frases</a></li>
+          <li><a href="#ensenanzas" class="nav-link">Enseñanzas</a></li>
+          <li><a href="#declaracion-accesibilidad" class="nav-link">Accesibilidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" tabindex="-1">
+
+    <!-- ═══════════════════════════════════════════════════
+         HERO — Introducción al Estoicismo
+         ═══════════════════════════════════════════════════ -->
+    <section id="hero" class="hero" aria-labelledby="hero-titulo" data-listening-section="hero">
+      <div class="container hero-content">
+        <div class="hero-decoration" aria-hidden="true"></div>
+        <h1 id="hero-titulo" class="hero-title">Filosofía Estoica</h1>
+        <p class="hero-subtitle">
+          Hace más de dos mil años, en las calles de Atenas y los palacios de Roma,
+          nació una filosofía práctica. No prometía riqueza ni fama. Prometía algo
+          más valioso: serenidad interior frente a cualquier circunstancia.
+        </p>
+        <p class="hero-subtitle-secondary">
+          El estoicismo te enseña a distinguir lo que puedes controlar de lo que no,
+          a vivir con virtud y a encontrar la calma en medio de la tormenta.
+        </p>
+        <a href="#principios" class="btn btn-primary">
+          Conocer los cuatro pilares estoicos
+        </a>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════
+         LOS 4 PILARES — Virtudes Cardinales
+         ═══════════════════════════════════════════════════ -->
+    <section id="principios" class="section" aria-labelledby="principios-titulo" data-listening-section="principios">
+      <div class="container">
+        <h2 id="principios-titulo" class="section-title">Los cuatro pilares del estoicismo</h2>
+        <p class="section-lead">
+          Los estoicos identificaron cuatro virtudes fundamentales. No son ideas
+          abstractas: son herramientas concretas para vivir mejor cada día.
+        </p>
+
+        <ul class="pillars-grid">
+          <li>
+            <article class="pillar-card" aria-labelledby="sabiduria-titulo">
+              <div class="pillar-icon" aria-hidden="true">I</div>
+              <h3 id="sabiduria-titulo" class="pillar-title">Sabiduría</h3>
+              <p class="pillar-text">
+                Saber qué está en tus manos y qué no. Actuar con criterio.
+                La sabiduría estoica no es acumular datos, sino tomar mejores
+                decisiones en cada momento.
+              </p>
+            </article>
+          </li>
+          <li>
+            <article class="pillar-card" aria-labelledby="coraje-titulo">
+              <div class="pillar-icon" aria-hidden="true">II</div>
+              <h3 id="coraje-titulo" class="pillar-title">Coraje</h3>
+              <p class="pillar-text">
+                Hacer lo correcto aunque cueste. El coraje no es ausencia de
+                miedo, sino actuar a pesar de él. Es levantarse cada mañana y
+                cumplir con tu deber.
+              </p>
+            </article>
+          </li>
+          <li>
+            <article class="pillar-card" aria-labelledby="justicia-titulo">
+              <div class="pillar-icon" aria-hidden="true">III</div>
+              <h3 id="justicia-titulo" class="pillar-title">Justicia</h3>
+              <p class="pillar-text">
+                Tratar a los demás con equidad y respeto. Somos parte de una
+                comunidad. Lo que haces afecta a otros, y lo que otros hacen
+                te afecta a ti.
+              </p>
+            </article>
+          </li>
+          <li>
+            <article class="pillar-card" aria-labelledby="templanza-titulo">
+              <div class="pillar-icon" aria-hidden="true">IV</div>
+              <h3 id="templanza-titulo" class="pillar-title">Templanza</h3>
+              <p class="pillar-text">
+                Dominar tus impulsos. No ser esclavo de los deseos. La templanza
+                te da libertad: dejas de necesitar cosas externas para estar
+                en paz.
+              </p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════
+         FRASES CÉLEBRES
+         ═══════════════════════════════════════════════════ -->
+    <section id="frases" class="section section-alt" aria-labelledby="frases-titulo" data-listening-section="frases">
+      <div class="container">
+        <h2 id="frases-titulo" class="section-title">Frases que resisten el paso del tiempo</h2>
+        <p class="section-lead">
+          Las palabras de estos tres hombres, separados por siglos y
+          circunstancias, comparten una misma voz: la de la razón y la calma.
+        </p>
+
+        <ul class="quotes-list">
+          <li>
+            <figure class="quote-card">
+              <div class="quote-portrait" role="img" aria-label="Busto de mármol de Marco Aurelio. Rostro sereno con barba rizada, típico de la estatuaria romana del siglo II."></div>
+              <blockquote cite="https://es.wikipedia.org/wiki/Marco_Aurelio">
+                <p class="quote-text">
+                  «La felicidad de tu vida depende de la calidad de tus
+                  pensamientos.»
+                </p>
+              </blockquote>
+              <figcaption class="quote-author">
+                <cite>Marco Aurelio</cite>
+                <span class="quote-role">Emperador romano (121–180 d.C.) · Autor de <em lang="la">Meditaciones</em></span>
+              </figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="quote-card">
+              <div class="quote-portrait" role="img" aria-label="Retrato de Séneca. Hombre de mediana edad con expresión serena, toga romana, representación clásica del filósofo cordobés."></div>
+              <blockquote cite="https://es.wikipedia.org/wiki/S%C3%A9neca">
+                <p class="quote-text">
+                  «No nos atrevemos a muchas cosas porque son difíciles, pero
+                  son difíciles porque no nos atrevemos a hacerlas.»
+                </p>
+              </blockquote>
+              <figcaption class="quote-author">
+                <cite>Séneca</cite>
+                <span class="quote-role">Filósofo y dramaturgo (4 a.C.–65 d.C.) · Autor de <em lang="la">Cartas a Lucilio</em></span>
+              </figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="quote-card">
+              <div class="quote-portrait" role="img" aria-label="Representación de Epicteto. Hombre mayor con barba, aspecto austero y digno, apoyado en un bastón. Evoca sus orígenes como esclavo que alcanzó la libertad."></div>
+              <blockquote cite="https://es.wikipedia.org/wiki/Epicteto">
+                <p class="quote-text">
+                  «No son las cosas las que perturban a los hombres, sino las
+                  opiniones que se hacen de ellas.»
+                </p>
+              </blockquote>
+              <figcaption class="quote-author">
+                <cite>Epicteto</cite>
+                <span class="quote-role">Filósofo (55–135 d.C.) · De esclavo a maestro · Autor del <em lang="la">Enquiridión</em></span>
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════
+         ENSEÑANZAS PRÁCTICAS
+         ═══════════════════════════════════════════════════ -->
+    <section id="ensenanzas" class="section section-has-parallax" aria-labelledby="ensenanzas-titulo" data-listening-section="ensenanzas">
+      <div class="section-parallax" aria-hidden="true">
+        <img
+          src="imagen1.png"
+          alt=""
+          class="section-parallax-img"
+          loading="lazy"
+        >
+      </div>
+      <div class="container section-content">
+        <h2 id="ensenanzas-titulo" class="section-title">Cuatro prácticas para aplicar hoy</h2>
+        <p class="section-lead">
+          El estoicismo no se lee: se vive. Estas cuatro ideas puedes ponerlas
+          en práctica al terminar de leer esta página.
+        </p>
+
+        <ul class="teachings-list">
+          <li>
+            <article class="teaching-card" aria-labelledby="ensenanza-dicotomia">
+              <h3 id="ensenanza-dicotomia" class="teaching-title">La dicotomía del control</h3>
+              <p class="teaching-text">
+                Cada mañana, pregúntate: de todo lo que me preocupa hoy,
+                ¿qué depende realmente de mí? Tus acciones, tus palabras y tus
+                juicios dependen de ti. La opinión de los demás, el tráfico o
+                el clima no. Invierte tu energía únicamente en lo primero.
+              </p>
+            </article>
+          </li>
+          <li>
+            <article class="teaching-card" aria-labelledby="ensenanza-memento-mori">
+              <h3 id="ensenanza-memento-mori" class="teaching-title">
+                <span lang="la">Memento Mori</span>
+              </h3>
+              <p class="teaching-text">
+                Recuerda que vas a morir. No es un pensamiento triste: es un
+                recordatorio para no aplazar lo importante. Si esta fuera tu
+                última semana, ¿a quién llamarías? ¿Qué harías? Hazlo hoy.
+              </p>
+            </article>
+          </li>
+          <li>
+            <article class="teaching-card" aria-labelledby="ensenanza-amor-fati">
+              <h3 id="ensenanza-amor-fati" class="teaching-title">
+                <span lang="la">Amor Fati</span>
+              </h3>
+              <p class="teaching-text">
+                Ama tu destino. No aceptes la realidad con resignación:
+                acéptala con entusiasmo. Cada obstáculo es una oportunidad
+                para practicar la virtud. Lo que no te mata te forma.
+              </p>
+            </article>
+          </li>
+          <li>
+            <article class="teaching-card" aria-labelledby="ensenanza-vista-desde-arriba">
+              <h3 id="ensenanza-vista-desde-arriba" class="teaching-title">La vista desde arriba</h3>
+              <p class="teaching-text">
+                Cuando algo te agobie, imagina que te elevas. Desde la
+                distancia de las estrellas, los problemas recuperan su tamaño
+                real. Esa discusión, ese plazo, esa preocupación: todo pasa.
+              </p>
+            </article>
+          </li>
+        </ul>
+
+        <p class="section-closing">
+          El estoicismo no pide que dejes de sentir. Te pide que elijas cómo
+          responder a lo que sientes. Esa es tu verdadera libertad.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════
+       FOOTER — Copyright y Declaración de Accesibilidad
+       ═══════════════════════════════════════════════════ -->
+  <footer class="site-footer" id="declaracion-accesibilidad" aria-labelledby="footer-titulo" data-listening-section="accesibilidad">
+    <div class="container">
+      <h2 id="footer-titulo" class="footer-title">Información del sitio</h2>
+
+      <p class="footer-copy">
+        &copy; 2026 Estoicismo — Filosofía para la vida.
+      </p>
+
+      <section class="a11y-statement" aria-labelledby="accesibilidad-titulo">
+        <h3 id="accesibilidad-titulo" class="a11y-title">Declaración de accesibilidad</h3>
+        <p class="a11y-text">
+          Este sitio web se ha diseñado siguiendo las pautas de accesibilidad
+          <abbr title="Web Content Accessibility Guidelines">WCAG</abbr> 2.2
+          Nivel AA y los requisitos del
+          <span lang="en">European Accessibility Act</span> (EAA).
+          Todas las imágenes incluyen texto alternativo descriptivo. La navegación
+          es posible mediante teclado y lectores de pantalla. El contraste de color
+          cumple con los ratios mínimos exigidos. Este sitio incluye un
+          <strong>modo escucha activo</strong> que narra todo el contenido mediante
+          síntesis de voz: se ofrece activación automática con opción de cancelación
+          en los primeros quince segundos, o activación manual con tabulador y enter.
+          Si encuentras alguna barrera, por favor
+          <a href="mailto:accesibilidad@estoicismo.ejemplo.com" class="a11y-link">
+            comunícate con nosotros por correo electrónico
+          </a>.
+        </p>
+      </section>
+    </div>
+  </footer>
+
+  <!-- Banner countdown — WCAG 2.2.1 Timing Adjustable (final del DOM, posición fija) -->
+  <div
+    id="banner-modo-auto"
+    class="listening-banner"
+    role="dialog"
+    aria-modal="false"
+    aria-labelledby="banner-modo-titulo"
+    aria-describedby="banner-modo-desc"
+    hidden
+  >
+    <div class="listening-banner-inner container">
+      <h2 id="banner-modo-titulo" class="listening-banner-title">
+        Modo escucha para personas con problemas de visión
+      </h2>
+      <p id="banner-modo-desc" class="listening-banner-desc">
+        En <span id="banner-countdown">15</span> segundos se activará el modo
+        escucha activo, que narrará todo el contenido de esta página.
+        Puedes cancelarlo si prefieres navegar con normalidad.
+        También puedes pulsar Escape para cancelar.
+      </p>
+      <div class="listening-banner-actions">
+        <button type="button" id="banner-cancelar" class="btn btn-secondary">
+          Cancelar activación automática
+        </button>
+        <button type="button" id="banner-activar-ahora" class="btn btn-primary">
+          Activar ahora
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel de controles del modo escucha activo -->
+  <div
+    id="panel-modo-escucha"
+    class="listening-panel"
+    role="region"
+    aria-label="Controles del modo escucha activo"
+    hidden
+  >
+    <p id="panel-estado" class="listening-panel-status" aria-live="polite">
+      Modo escucha activo
+    </p>
+    <div class="listening-panel-actions">
+      <button type="button" id="modo-pausar" class="btn btn-secondary listening-panel-btn">
+        Pausar
+      </button>
+      <button type="button" id="modo-reanudar" class="btn btn-secondary listening-panel-btn" hidden>
+        Reanudar
+      </button>
+      <button type="button" id="modo-siguiente" class="btn btn-secondary listening-panel-btn">
+        Siguiente sección
+      </button>
+      <button type="button" id="modo-salir" class="btn btn-primary listening-panel-btn">
+        Salir del modo
+      </button>
+    </div>
+  </div>
+
+  <script src="js/speech-engine.js"></script>
+  <script src="js/narration-script.js"></script>
+  <script src="js/listening-mode.js"></script>
+  <script src="js/keyboard-speaker.js"></script>
+  <script src="js/auto-start-banner.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
